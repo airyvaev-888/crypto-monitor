@@ -2,8 +2,8 @@
   {
     "symbol": "BTC",
     "name": "Bitcoin",
-    "price": 48398,
-    "market_cap": 973983706851,
+    "price": 47674,
+    "market_cap": 959448867134,
     "exchanges": [
       "bitget",
       "gateio",
@@ -11,13 +11,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ETH",
     "name": "Ethereum",
-    "price": 1486.91,
-    "market_cap": 181848930327,
+    "price": 1473.89,
+    "market_cap": 180262511352,
     "exchanges": [
       "bitget",
       "gateio",
@@ -25,13 +25,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USDC",
     "name": "USDC",
-    "price": 0.999796,
-    "market_cap": 69724342104,
+    "price": 0.999771,
+    "market_cap": 69717478133,
     "exchanges": [
       "bitget",
       "gateio",
@@ -39,13 +39,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BNB",
     "name": "BNB",
-    "price": 455.44,
-    "market_cap": 59894343717,
+    "price": 451.07,
+    "market_cap": 59326078834,
     "exchanges": [
       "bitget",
       "gateio",
@@ -53,13 +53,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "XRP",
     "name": "XRP",
-    "price": 0.790141,
-    "market_cap": 50368839875,
+    "price": 0.78173,
+    "market_cap": 49836359384,
     "exchanges": [
       "bitget",
       "gateio",
@@ -67,13 +67,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SOL",
     "name": "Solana",
-    "price": 57.92,
-    "market_cap": 34425620742,
+    "price": 57.48,
+    "market_cap": 34160402807,
     "exchanges": [
       "bitget",
       "gateio",
@@ -81,13 +81,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "TRX",
     "name": "TRON",
-    "price": 0.275498,
-    "market_cap": 26195932919,
+    "price": 0.275055,
+    "market_cap": 26153593470,
     "exchanges": [
       "bitget",
       "gateio",
@@ -95,13 +95,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "HYPE",
     "name": "Hyperliquid",
-    "price": 61.18,
-    "market_cap": 14532758079,
+    "price": 60.62,
+    "market_cap": 14401287900,
     "exchanges": [
       "bitget",
       "gateio",
@@ -109,13 +109,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ZEC",
     "name": "Zcash",
-    "price": 726.72,
-    "market_cap": 12421833027,
+    "price": 718.66,
+    "market_cap": 12289802925,
     "exchanges": [
       "bitget",
       "gateio",
@@ -123,24 +123,24 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "LEO",
     "name": "LEO Token",
-    "price": 9.67,
-    "market_cap": 8897573638,
+    "price": 9.66,
+    "market_cap": 8882663792,
     "exchanges": [
       "gateio",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "DOGE",
     "name": "Dogecoin",
-    "price": 0.0488836,
-    "market_cap": 7681417753,
+    "price": 0.04808844,
+    "market_cap": 7556535691,
     "exchanges": [
       "bitget",
       "gateio",
@@ -148,13 +148,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USDS",
     "name": "USDS",
-    "price": 0.999934,
-    "market_cap": 7139172636,
+    "price": 0.999843,
+    "market_cap": 7139734368,
     "exchanges": [
       "bitget",
       "gateio",
@@ -162,13 +162,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "LINK",
     "name": "Chainlink",
-    "price": 7.26,
-    "market_cap": 5569975373,
+    "price": 7.21,
+    "market_cap": 5531782363,
     "exchanges": [
       "bitget",
       "gateio",
@@ -176,40 +176,40 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ADA",
-    "name": "Cardano",
-    "price": 0.125308,
-    "market_cap": 4711997778,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USDE",
     "name": "Ethena USDe",
-    "price": 0.999821,
-    "market_cap": 4707551273,
+    "price": 0.999754,
+    "market_cap": 4713025076,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ADA",
+    "name": "Cardano",
+    "price": 0.12375,
+    "market_cap": 4653481107,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "XLM",
     "name": "Stellar",
-    "price": 0.127212,
-    "market_cap": 4530148724,
+    "price": 0.124323,
+    "market_cap": 4427358070,
     "exchanges": [
       "bitget",
       "gateio",
@@ -217,13 +217,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BCH",
     "name": "Bitcoin Cash",
-    "price": 188.33,
-    "market_cap": 3791036981,
+    "price": 185.55,
+    "market_cap": 3735358260,
     "exchanges": [
       "bitget",
       "gateio",
@@ -231,13 +231,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "NEAR",
     "name": "NEAR Protocol",
-    "price": 2.52,
-    "market_cap": 3305925579,
+    "price": 2.49,
+    "market_cap": 3275114817,
     "exchanges": [
       "bitget",
       "gateio",
@@ -245,13 +245,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "LTC",
     "name": "Litecoin",
-    "price": 40.68,
-    "market_cap": 3169822069,
+    "price": 40.21,
+    "market_cap": 3132712203,
     "exchanges": [
       "bitget",
       "gateio",
@@ -259,50 +259,50 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BTW",
     "name": "Bitway",
-    "price": 4.4,
-    "market_cap": 3159627340,
+    "price": 4.33,
+    "market_cap": 3113054987,
     "exchanges": [
       "bitget",
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "XAUT",
     "name": "Tether Gold",
-    "price": 3709.37,
-    "market_cap": 3000861895,
+    "price": 3707.51,
+    "market_cap": 2999362328,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "RLUSD",
     "name": "Ripple USD",
-    "price": 0.999826,
-    "market_cap": 2935045889,
+    "price": 0.999835,
+    "market_cap": 2945097197,
     "exchanges": [
       "bitget",
       "gateio",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "CC",
     "name": "Canton",
-    "price": 0.070088,
-    "market_cap": 2818182735,
+    "price": 0.069284,
+    "market_cap": 2785946256,
     "exchanges": [
       "bitget",
       "gateio",
@@ -310,13 +310,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "AVAX",
     "name": "Avalanche",
     "price": 5.84,
-    "market_cap": 2612303717,
+    "market_cap": 2611300030,
     "exchanges": [
       "bitget",
       "gateio",
@@ -324,38 +324,38 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USDG",
     "name": "Global Dollar",
-    "price": 0.99997,
-    "market_cap": 2537785669,
+    "price": 0.99998,
+    "market_cap": 2537821150,
     "exchanges": [
       "gateio",
       "kucoin",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PYUSD",
     "name": "PayPal USD",
-    "price": 0.999886,
-    "market_cap": 2485653866,
+    "price": 0.999847,
+    "market_cap": 2485639309,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SUI",
     "name": "Sui",
-    "price": 0.588454,
-    "market_cap": 2447755102,
+    "price": 0.58312,
+    "market_cap": 2425519591,
     "exchanges": [
       "bitget",
       "gateio",
@@ -363,13 +363,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "UNI",
     "name": "Uniswap",
-    "price": 3.99,
-    "market_cap": 2419415838,
+    "price": 3.94,
+    "market_cap": 2387859928,
     "exchanges": [
       "bitget",
       "gateio",
@@ -377,23 +377,23 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USDY",
     "name": "Ondo US Dollar Yield",
     "price": 1.15,
-    "market_cap": 2361806994,
+    "market_cap": 2362814120,
     "exchanges": [
       "gateio"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "GRAM",
     "name": "Gram (prev. Toncoin)",
-    "price": 0.780898,
-    "market_cap": 2284099286,
+    "price": 0.773219,
+    "market_cap": 2262583776,
     "exchanges": [
       "bitget",
       "gateio",
@@ -401,13 +401,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "HBAR",
     "name": "Hedera",
-    "price": 0.04795499,
-    "market_cap": 2125730458,
+    "price": 0.04744827,
+    "market_cap": 2102600530,
     "exchanges": [
       "bitget",
       "gateio",
@@ -415,13 +415,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USD1",
     "name": "USD1",
-    "price": 0.998716,
-    "market_cap": 2077063920,
+    "price": 0.99876,
+    "market_cap": 2077163499,
     "exchanges": [
       "bitget",
       "gateio",
@@ -429,13 +429,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SHIB",
     "name": "Shiba Inu",
     "price": 3.26e-06,
-    "market_cap": 1922901381,
+    "market_cap": 1917691021,
     "exchanges": [
       "bitget",
       "gateio",
@@ -443,25 +443,25 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "OKB",
     "name": "OKB",
-    "price": 86.06,
-    "market_cap": 1807236453,
+    "price": 86.32,
+    "market_cap": 1812512198,
     "exchanges": [
       "gateio",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "TAO",
     "name": "Bittensor",
-    "price": 150.49,
-    "market_cap": 1765665383,
+    "price": 148.92,
+    "market_cap": 1747128944,
     "exchanges": [
       "bitget",
       "gateio",
@@ -469,75 +469,75 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "CRO",
     "name": "Cronos",
-    "price": 0.03366272,
-    "market_cap": 1750201352,
+    "price": 0.03355343,
+    "market_cap": 1744647914,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "QNT",
-    "name": "Quant",
-    "price": 119.55,
-    "market_cap": 1740209571,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "U",
     "name": "United Stables",
-    "price": 0.999939,
-    "market_cap": 1716539370,
+    "price": 0.999897,
+    "market_cap": 1716207853,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "QNT",
+    "name": "Quant",
+    "price": 117.87,
+    "market_cap": 1715362079,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "PAXG",
     "name": "PAX Gold",
-    "price": 3706.78,
-    "market_cap": 1621172589,
+    "price": 3707.16,
+    "market_cap": 1621349513,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USDF",
     "name": "Falcon USD",
-    "price": 0.996182,
-    "market_cap": 1576403796,
+    "price": 0.996071,
+    "market_cap": 1576234012,
     "exchanges": [
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PEPE",
     "name": "Pepe",
-    "price": 3.64e-06,
-    "market_cap": 1533397520,
+    "price": 3.62e-06,
+    "market_cap": 1521167621,
     "exchanges": [
       "bitget",
       "gateio",
@@ -545,25 +545,25 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USDD",
     "name": "USDD",
-    "price": 0.996974,
-    "market_cap": 1455168894,
+    "price": 0.999313,
+    "market_cap": 1458146465,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "AAVE",
     "name": "Aave",
-    "price": 90.62,
-    "market_cap": 1399700957,
+    "price": 89.72,
+    "market_cap": 1385700751,
     "exchanges": [
       "bitget",
       "gateio",
@@ -571,13 +571,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ENA",
     "name": "Ethena",
-    "price": 0.100609,
-    "market_cap": 1367648072,
+    "price": 0.099747,
+    "market_cap": 1355982831,
     "exchanges": [
       "bitget",
       "gateio",
@@ -585,99 +585,99 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "M",
     "name": "MemeCore",
-    "price": 0.555208,
-    "market_cap": 1281608019,
+    "price": 0.559554,
+    "market_cap": 1292129021,
     "exchanges": [
       "bitget",
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PIEVERSE",
     "name": "Pieverse",
-    "price": 4.59,
-    "market_cap": 1259987686,
+    "price": 4.63,
+    "market_cap": 1271954596,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "RAIN",
     "name": "Rain",
-    "price": 0.00175337,
-    "market_cap": 1252636215,
+    "price": 0.00173158,
+    "market_cap": 1237083346,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "JST",
     "name": "JUST",
-    "price": 0.153658,
-    "market_cap": 1232034298,
+    "price": 0.154121,
+    "market_cap": 1235715109,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "HTX",
     "name": "HTX DAO",
     "price": 1.32e-06,
-    "market_cap": 1174370249,
+    "market_cap": 1172005589,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "VVV",
     "name": "Venice Token",
-    "price": 23.71,
-    "market_cap": 1172508336,
+    "price": 23.16,
+    "market_cap": 1145371366,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USDGO",
     "name": "USDGO",
     "price": 1.0,
-    "market_cap": 1127624998,
+    "market_cap": 1127489925,
     "exchanges": [
       "bitget"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ONDO",
     "name": "Ondo",
-    "price": 0.217604,
-    "market_cap": 1059586537,
+    "price": 0.214218,
+    "market_cap": 1043157886,
     "exchanges": [
       "bitget",
       "gateio",
@@ -685,13 +685,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ASTER",
     "name": "Aster",
-    "price": 0.399762,
-    "market_cap": 1011468014,
+    "price": 0.39967,
+    "market_cap": 1011676777,
     "exchanges": [
       "bitget",
       "gateio",
@@ -699,13 +699,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SKY",
     "name": "Sky",
-    "price": 0.04294995,
-    "market_cap": 998521628,
+    "price": 0.04278136,
+    "market_cap": 994539286,
     "exchanges": [
       "bitget",
       "gateio",
@@ -713,13 +713,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "DOT",
     "name": "Polkadot",
-    "price": 0.556418,
-    "market_cap": 955073971,
+    "price": 0.552307,
+    "market_cap": 947998758,
     "exchanges": [
       "bitget",
       "gateio",
@@ -727,13 +727,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "MORPHO",
     "name": "Morpho",
-    "price": 1.33,
-    "market_cap": 937787536,
+    "price": 1.31,
+    "market_cap": 924910578,
     "exchanges": [
       "bitget",
       "gateio",
@@ -741,38 +741,24 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BGB",
     "name": "Bitget Token",
-    "price": 1.28,
-    "market_cap": 892576434,
+    "price": 1.26,
+    "market_cap": 883272249,
     "exchanges": [
       "bitget",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "PUMP",
-    "name": "Pump.fun",
-    "price": 0.00245149,
-    "market_cap": 856547853,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ICP",
     "name": "Internet Computer",
-    "price": 1.52,
-    "market_cap": 850036617,
+    "price": 1.51,
+    "market_cap": 845084054,
     "exchanges": [
       "bitget",
       "gateio",
@@ -780,13 +766,27 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "PUMP",
+    "name": "Pump.fun",
+    "price": 0.00241661,
+    "market_cap": 844284772,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "ALGO",
     "name": "Algorand",
-    "price": 0.092868,
-    "market_cap": 843912046,
+    "price": 0.09256,
+    "market_cap": 841164640,
     "exchanges": [
       "bitget",
       "gateio",
@@ -794,13 +794,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "WLD",
     "name": "Worldcoin",
-    "price": 0.209511,
-    "market_cap": 802324622,
+    "price": 0.207025,
+    "market_cap": 793233122,
     "exchanges": [
       "bitget",
       "gateio",
@@ -808,25 +808,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "MNT",
-    "name": "Mantle",
-    "price": 0.24018,
-    "market_cap": 795477920,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ETC",
     "name": "Ethereum Classic",
-    "price": 4.9,
-    "market_cap": 781184977,
+    "price": 4.94,
+    "market_cap": 787334347,
     "exchanges": [
       "bitget",
       "gateio",
@@ -834,34 +822,46 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "MNT",
+    "name": "Mantle",
+    "price": 0.235578,
+    "market_cap": 780724782,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "GT",
     "name": "Gate",
-    "price": 6.18,
-    "market_cap": 723517385,
+    "price": 6.16,
+    "market_cap": 719263113,
     "exchanges": [
       "gateio"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "GHO",
     "name": "GHO",
-    "price": 0.999566,
-    "market_cap": 709691896,
+    "price": 0.999331,
+    "market_cap": 709527448,
     "exchanges": [
       "bitget",
       "gateio"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ARB",
     "name": "Arbitrum",
-    "price": 0.100042,
-    "market_cap": 700058746,
+    "price": 0.09976,
+    "market_cap": 698067742,
     "exchanges": [
       "bitget",
       "gateio",
@@ -869,13 +869,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "JUP",
     "name": "Jupiter",
-    "price": 0.207106,
-    "market_cap": 687460663,
+    "price": 0.202577,
+    "market_cap": 672280710,
     "exchanges": [
       "bitget",
       "gateio",
@@ -883,26 +883,26 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "KAS",
     "name": "Kaspa",
-    "price": 0.02462398,
-    "market_cap": 685952415,
+    "price": 0.0239595,
+    "market_cap": 667370016,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "POL",
     "name": "POL (ex-MATIC)",
-    "price": 0.06297,
-    "market_cap": 671676853,
+    "price": 0.06238,
+    "market_cap": 665415946,
     "exchanges": [
       "bitget",
       "gateio",
@@ -910,37 +910,37 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PEARL",
     "name": "Pearl",
-    "price": 1.64,
-    "market_cap": 665820756,
+    "price": 1.62,
+    "market_cap": 657814503,
     "exchanges": [
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PI",
     "name": "Pi Network",
-    "price": 0.056745,
-    "market_cap": 648965662,
+    "price": 0.056635,
+    "market_cap": 647730939,
     "exchanges": [
       "bitget",
       "gateio",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "NIGHT",
     "name": "Midnight",
-    "price": 0.03864053,
-    "market_cap": 641718736,
+    "price": 0.03830762,
+    "market_cap": 636222629,
     "exchanges": [
       "bitget",
       "gateio",
@@ -948,24 +948,24 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "KCS",
     "name": "KuCoin",
-    "price": 4.31,
-    "market_cap": 602084890,
+    "price": 4.28,
+    "market_cap": 598200113,
     "exchanges": [
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "RENDER",
     "name": "Render",
-    "price": 1.07,
-    "market_cap": 595422564,
+    "price": 1.058,
+    "market_cap": 589029022,
     "exchanges": [
       "bitget",
       "gateio",
@@ -973,38 +973,38 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ATOM",
-    "name": "Cosmos Hub",
-    "price": 0.997824,
-    "market_cap": 545947326,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BDX",
     "name": "Beldex",
-    "price": 0.069082,
-    "market_cap": 543841180,
+    "price": 0.068918,
+    "market_cap": 542969112,
     "exchanges": [
       "gateio",
       "kucoin"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ATOM",
+    "name": "Cosmos Hub",
+    "price": 0.985517,
+    "market_cap": 539226313,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "LIT",
     "name": "Lighter",
-    "price": 2.11,
-    "market_cap": 526884975,
+    "price": 2.1,
+    "market_cap": 524665786,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1012,49 +1012,49 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "NEXO",
     "name": "NEXO",
-    "price": 0.525205,
-    "market_cap": 525204675,
+    "price": 0.522143,
+    "market_cap": 522198043,
     "exchanges": [
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "CAKE",
     "name": "PancakeSwap",
-    "price": 1.42,
-    "market_cap": 518682559,
+    "price": 1.41,
+    "market_cap": 514119201,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "TUSD",
     "name": "TrueUSD",
-    "price": 0.99909,
-    "market_cap": 494065211,
+    "price": 1.0,
+    "market_cap": 494087760,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "INJ",
     "name": "Injective",
-    "price": 4.89,
-    "market_cap": 489211573,
+    "price": 4.83,
+    "market_cap": 483312464,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1062,36 +1062,36 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "XDC",
     "name": "XDC Network",
-    "price": 0.02417765,
-    "market_cap": 482264080,
+    "price": 0.0238854,
+    "market_cap": 476333638,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "币安人生",
     "name": "币安人生 (BinanceLife)",
-    "price": 0.481171,
-    "market_cap": 481170840,
+    "price": 0.475841,
+    "market_cap": 475833176,
     "exchanges": [
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ZRO",
     "name": "LayerZero",
-    "price": 0.661292,
-    "market_cap": 433421396,
+    "price": 0.644723,
+    "market_cap": 422615371,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1099,26 +1099,26 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "FLR",
     "name": "Flare",
-    "price": 0.00435223,
-    "market_cap": 383298964,
+    "price": 0.00429907,
+    "market_cap": 378618915,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "STX",
     "name": "Stacks",
-    "price": 0.20207,
-    "market_cap": 381880708,
+    "price": 0.199,
+    "market_cap": 376090296,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1126,52 +1126,52 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "DASH",
     "name": "Dash",
-    "price": 28.73,
-    "market_cap": 369736625,
+    "price": 28.53,
+    "market_cap": 367331765,
     "exchanges": [
       "gateio",
       "kucoin",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ETHFI",
-    "name": "Ether.fi",
-    "price": 0.363802,
-    "market_cap": 363269359,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BTT",
     "name": "BitTorrent",
-    "price": 3.67324e-07,
-    "market_cap": 355706009,
+    "price": 3.78826e-07,
+    "market_cap": 366748369,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ETHFI",
+    "name": "Ether.fi",
+    "price": 0.358797,
+    "market_cap": 358245646,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "FIL",
     "name": "Filecoin",
-    "price": 0.40249,
-    "market_cap": 344708238,
+    "price": 0.406757,
+    "market_cap": 348363448,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1179,26 +1179,26 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "VET",
     "name": "VeChain",
-    "price": 0.00400338,
-    "market_cap": 344230457,
+    "price": 0.00397877,
+    "market_cap": 342098173,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PYTH",
     "name": "Pyth Network",
-    "price": 0.04205594,
-    "market_cap": 331188721,
+    "price": 0.04124928,
+    "market_cap": 325056171,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1206,35 +1206,35 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "DRV",
     "name": "Derive",
-    "price": 0.297703,
-    "market_cap": 316540037,
+    "price": 0.297943,
+    "market_cap": 316784670,
     "exchanges": [
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "APEPE",
     "name": "Ape and Pepe",
-    "price": 1.49e-06,
-    "market_cap": 312738866,
+    "price": 1.45e-06,
+    "market_cap": 304876737,
     "exchanges": [
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "APT",
     "name": "Aptos",
-    "price": 0.342534,
-    "market_cap": 306531789,
+    "price": 0.337595,
+    "market_cap": 302049723,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1242,13 +1242,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "RAY",
     "name": "Raydium",
-    "price": 1.12,
-    "market_cap": 303332109,
+    "price": 1.11,
+    "market_cap": 300093105,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1256,13 +1256,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "STRK",
     "name": "Starknet",
-    "price": 0.03770811,
-    "market_cap": 298114540,
+    "price": 0.03790275,
+    "market_cap": 299645379,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1270,26 +1270,26 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BSV",
     "name": "Bitcoin SV",
-    "price": 14.47,
-    "market_cap": 291179370,
+    "price": 14.48,
+    "market_cap": 291395708,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "AERO",
     "name": "Aero",
-    "price": 0.343503,
-    "market_cap": 273984994,
+    "price": 0.344332,
+    "market_cap": 274666525,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1297,37 +1297,37 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "FDUSD",
     "name": "First Digital USD",
-    "price": 0.997437,
-    "market_cap": 254976516,
+    "price": 0.997261,
+    "market_cap": 254919849,
     "exchanges": [
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SUN",
     "name": "Sun Token",
-    "price": 0.01320433,
-    "market_cap": 253720468,
+    "price": 0.01317586,
+    "market_cap": 253121742,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "TRUMP",
     "name": "Official Trump",
-    "price": 0.753252,
-    "market_cap": 243954199,
+    "price": 0.741479,
+    "market_cap": 240078277,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1335,13 +1335,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "TIA",
     "name": "Celestia",
-    "price": 0.239045,
-    "market_cap": 238751095,
+    "price": 0.236786,
+    "market_cap": 236473098,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1349,114 +1349,114 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "GRASS",
-    "name": "Grass",
-    "price": 0.317734,
-    "market_cap": 233191681,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "STABLE",
     "name": "​​Stable",
-    "price": 0.01284064,
-    "market_cap": 231117406,
+    "price": 0.0127895,
+    "market_cap": 230194916,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "GRASS",
+    "name": "Grass",
+    "price": 0.312847,
+    "market_cap": 229618169,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "SPX",
     "name": "SPX6900",
-    "price": 0.240856,
-    "market_cap": 224233502,
+    "price": 0.236415,
+    "market_cap": 220114852,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "FRAX",
     "name": "Legacy Frax Dollar",
-    "price": 0.993606,
-    "market_cap": 217647598,
+    "price": 0.993138,
+    "market_cap": 217547760,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "USAT",
-    "name": "USAT",
-    "price": 0.998721,
-    "market_cap": 214492903,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "LUNC",
     "name": "Terra Luna Classic",
-    "price": 3.862e-05,
-    "market_cap": 213370474,
+    "price": 3.927e-05,
+    "market_cap": 216947555,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "XTZ",
-    "name": "Tezos",
-    "price": 0.18949,
-    "market_cap": 209163104,
+    "symbol": "USAT",
+    "name": "USAT",
+    "price": 0.998841,
+    "market_cap": 214519407,
     "exchanges": [
       "bitget",
       "gateio",
-      "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BEAM",
     "name": "Beam",
-    "price": 0.0036122,
-    "market_cap": 207650770,
+    "price": 0.00367194,
+    "market_cap": 211011393,
     "exchanges": [
       "bitget"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "XTZ",
+    "name": "Tezos",
+    "price": 0.188098,
+    "market_cap": 207630750,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "PENGU",
     "name": "Pudgy Penguins",
-    "price": 0.00329699,
-    "market_cap": 207250236,
+    "price": 0.00323585,
+    "market_cap": 203419887,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1464,51 +1464,51 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "SEI",
-    "name": "Sei",
-    "price": 0.03005414,
-    "market_cap": 202028620,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "CRV",
-    "name": "Curve DAO",
-    "price": 0.126691,
-    "market_cap": 201998711,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "OZO",
     "name": "Ozone Chain",
-    "price": 0.209788,
-    "market_cap": 201592448,
+    "price": 0.209954,
+    "market_cap": 201751204,
     "exchanges": [
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "CRV",
+    "name": "Curve DAO",
+    "price": 0.125921,
+    "market_cap": 200771142,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "SEI",
+    "name": "Sei",
+    "price": 0.02976857,
+    "market_cap": 200278854,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "FET",
     "name": "Artificial Superintelligence Alliance",
-    "price": 0.085666,
-    "market_cap": 198017304,
+    "price": 0.085742,
+    "market_cap": 198428093,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1516,35 +1516,35 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "CAP",
     "name": "Cap",
-    "price": 0.126734,
-    "market_cap": 197705677,
+    "price": 0.126798,
+    "market_cap": 197803880,
     "exchanges": [
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "GNO",
     "name": "Gnosis",
-    "price": 72.35,
-    "market_cap": 190971020,
+    "price": 72.68,
+    "market_cap": 191857925,
     "exchanges": [
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SENT",
     "name": "Sentient",
-    "price": 0.02629531,
-    "market_cap": 190322318,
+    "price": 0.02634948,
+    "market_cap": 190712570,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1552,53 +1552,25 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "UB",
     "name": "Unibase",
-    "price": 0.074894,
-    "market_cap": 187234025,
+    "price": 0.075607,
+    "market_cap": 189055231,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "MON",
-    "name": "Monad",
-    "price": 0.00685683,
-    "market_cap": 177828745,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "VIRTUAL",
-    "name": "Virtuals Protocol",
-    "price": 0.265702,
-    "market_cap": 174934507,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "KITE",
     "name": "Kite",
-    "price": 0.072628,
-    "market_cap": 173667740,
+    "price": 0.073084,
+    "market_cap": 174757642,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1606,25 +1578,41 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "DCR",
-    "name": "Decred",
-    "price": 9.75,
-    "market_cap": 172927803,
+    "symbol": "MON",
+    "name": "Monad",
+    "price": 0.00669639,
+    "market_cap": 173692068,
     "exchanges": [
+      "bitget",
       "gateio",
       "kucoin",
-      "mexc"
+      "mexc",
+      "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "VIRTUAL",
+    "name": "Virtuals Protocol",
+    "price": 0.262736,
+    "market_cap": 172984599,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "WLFI",
     "name": "World Liberty Financial",
-    "price": 0.00628441,
-    "market_cap": 167624675,
+    "price": 0.0064718,
+    "market_cap": 172628028,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1632,27 +1620,25 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "BONK",
-    "name": "Bonk",
-    "price": 1.9e-06,
-    "market_cap": 167048976,
+    "symbol": "DCR",
+    "name": "Decred",
+    "price": 9.72,
+    "market_cap": 169800842,
     "exchanges": [
-      "bitget",
       "gateio",
       "kucoin",
-      "mexc",
-      "okx"
+      "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PENDLE",
     "name": "Pendle",
-    "price": 0.952554,
-    "market_cap": 165911496,
+    "price": 0.962649,
+    "market_cap": 167583464,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1660,13 +1646,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "KAIA",
     "name": "Kaia",
-    "price": 0.02544475,
-    "market_cap": 165091672,
+    "price": 0.02565044,
+    "market_cap": 166417891,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1674,13 +1660,27 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "BONK",
+    "name": "Bonk",
+    "price": 1.88e-06,
+    "market_cap": 165595869,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "NFT",
     "name": "AINFT",
-    "price": 1.65817e-07,
-    "market_cap": 164176387,
+    "price": 1.65448e-07,
+    "market_cap": 163810549,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1688,112 +1688,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "GRT",
-    "name": "The Graph",
-    "price": 0.01444754,
-    "market_cap": 158075157,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "LDO",
-    "name": "Lido DAO",
-    "price": 0.188303,
-    "market_cap": 154958817,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "BP",
-    "name": "Backpack",
-    "price": 0.61706,
-    "market_cap": 154264095,
-    "exchanges": [
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "FF",
-    "name": "Falcon Finance",
-    "price": 0.04059651,
-    "market_cap": 152203098,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "GUSD",
-    "name": "GUSD",
-    "price": 0.998835,
-    "market_cap": 149615498,
-    "exchanges": [
-      "gateio"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "SOON",
-    "name": "SOON",
-    "price": 0.228256,
-    "market_cap": 148573052,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "RUNE",
-    "name": "THORChain",
-    "price": 0.441711,
-    "market_cap": 145168982,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "OP",
-    "name": "Optimism",
-    "price": 0.06258,
-    "market_cap": 143355682,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "CFX",
     "name": "Conflux",
-    "price": 0.0271534,
-    "market_cap": 142872046,
+    "price": 0.03060504,
+    "market_cap": 160787444,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1801,163 +1702,248 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "GRT",
+    "name": "The Graph",
+    "price": 0.0143266,
+    "market_cap": 156742932,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "BP",
+    "name": "Backpack",
+    "price": 0.613515,
+    "market_cap": 153346998,
+    "exchanges": [
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "LDO",
+    "name": "Lido DAO",
+    "price": 0.186194,
+    "market_cap": 153247146,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "FF",
+    "name": "Falcon Finance",
+    "price": 0.04042322,
+    "market_cap": 151558236,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "SOON",
+    "name": "SOON",
+    "price": 0.230786,
+    "market_cap": 150167140,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "GUSD",
+    "name": "GUSD",
+    "price": 0.998013,
+    "market_cap": 149492879,
+    "exchanges": [
+      "gateio"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "RUNE",
+    "name": "THORChain",
+    "price": 0.436903,
+    "market_cap": 143589180,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "GEOD",
     "name": "Geodnet",
-    "price": 0.189013,
-    "market_cap": 142444698,
+    "price": 0.18878,
+    "market_cap": 142269490,
     "exchanges": [
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "OP",
+    "name": "Optimism",
+    "price": 0.06187,
+    "market_cap": 141754611,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "VSN",
     "name": "Vision",
-    "price": 0.03662633,
-    "market_cap": 140882851,
+    "price": 0.03651339,
+    "market_cap": 140449374,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "PREDICT",
-    "name": "Predict.fun",
-    "price": 0.86631,
-    "market_cap": 138609585,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ZBCN",
-    "name": "Zebec Network",
-    "price": 0.00137284,
-    "market_cap": 137282580,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "FLOKI",
-    "name": "FLOKI",
-    "price": 1.422e-05,
-    "market_cap": 137123562,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "QRL",
-    "name": "Quantum Resistant Ledger",
-    "price": 1.74,
-    "market_cap": 136105908,
-    "exchanges": [
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "GOMINING",
     "name": "GoMining Token",
-    "price": 0.337883,
-    "market_cap": 135911175,
+    "price": 0.338724,
+    "market_cap": 136212244,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "PREDICT",
+    "name": "Predict.fun",
+    "price": 0.850165,
+    "market_cap": 136101189,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "FLOKI",
+    "name": "FLOKI",
+    "price": 1.407e-05,
+    "market_cap": 135630450,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "QRL",
+    "name": "Quantum Resistant Ledger",
+    "price": 1.73,
+    "market_cap": 135415164,
+    "exchanges": [
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ZBCN",
+    "name": "Zebec Network",
+    "price": 0.00135141,
+    "market_cap": 135136989,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "JASMY",
     "name": "JasmyCoin",
-    "price": 0.00273283,
-    "market_cap": 135125008,
+    "price": 0.00270865,
+    "market_cap": 133925965,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "MX",
     "name": "MX",
-    "price": 1.45,
-    "market_cap": 133560441,
+    "price": 1.46,
+    "market_cap": 133802261,
     "exchanges": [
       "bitget",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "NVDAX",
-    "name": "NVIDIA xStock",
-    "price": 128.87,
-    "market_cap": 128728460,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "DGAI",
     "name": "DGrid AI",
-    "price": 0.850314,
-    "market_cap": 127547094,
+    "price": 0.862727,
+    "market_cap": 129458681,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "AR",
-    "name": "Arweave",
-    "price": 1.94,
-    "market_cap": 127221320,
+    "symbol": "NVDAX",
+    "name": "NVIDIA xStock",
+    "price": 128.13,
+    "market_cap": 127999595,
     "exchanges": [
-      "bitget",
       "gateio",
       "kucoin",
-      "mexc",
-      "okx"
+      "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "XPL",
     "name": "Plasma",
-    "price": 0.02547019,
-    "market_cap": 127067940,
+    "price": 0.02548876,
+    "market_cap": 127234260,
     "exchanges": [
       "bitget",
       "gateio",
@@ -1965,62 +1951,63 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "AR",
+    "name": "Arweave",
+    "price": 1.92,
+    "market_cap": 126177733,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "CRVUSD",
     "name": "crvUSD",
-    "price": 0.998073,
-    "market_cap": 125718911,
+    "price": 0.998002,
+    "market_cap": 125799859,
     "exchanges": [
       "gateio"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "Q",
-    "name": "Quack AI",
-    "price": 0.02380519,
-    "market_cap": 121950011,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "CARDS",
     "name": "Collector Crypt",
-    "price": 0.135049,
-    "market_cap": 121065419,
+    "price": 0.136337,
+    "market_cap": 122226477,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "IOTA",
-    "name": "IOTA",
-    "price": 0.0251811,
-    "market_cap": 120624492,
+    "symbol": "Q",
+    "name": "Quack AI",
+    "price": 0.0237563,
+    "market_cap": 121698109,
     "exchanges": [
+      "bitget",
       "gateio",
       "kucoin",
-      "mexc",
-      "okx"
+      "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ENS",
     "name": "Ethereum Name Service",
-    "price": 2.85,
-    "market_cap": 120509682,
+    "price": 2.88,
+    "market_cap": 121566955,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2028,35 +2015,48 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "THETA",
-    "name": "Theta Network",
-    "price": 0.120111,
-    "market_cap": 120110600,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USDF",
     "name": "Aster USDF",
-    "price": 0.998186,
-    "market_cap": 119891775,
+    "price": 0.998259,
+    "market_cap": 119901185,
     "exchanges": [
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "IOTA",
+    "name": "IOTA",
+    "price": 0.02498718,
+    "market_cap": 119698282,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "THETA",
+    "name": "Theta Network",
+    "price": 0.119672,
+    "market_cap": 119697661,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "COMP",
     "name": "Compound",
-    "price": 11.53,
-    "market_cap": 115304406,
+    "price": 11.56,
+    "market_cap": 115646864,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2064,13 +2064,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "KMNO",
     "name": "Kamino",
-    "price": 0.01856575,
-    "market_cap": 115158551,
+    "price": 0.01842306,
+    "market_cap": 114308308,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2078,13 +2078,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "WIF",
     "name": "dogwifhat",
-    "price": 0.114666,
-    "market_cap": 114542828,
+    "price": 0.113643,
+    "market_cap": 113487883,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2092,24 +2092,24 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "AKT",
     "name": "Akash Network",
-    "price": 0.376601,
-    "market_cap": 113281437,
+    "price": 0.375622,
+    "market_cap": 112987652,
     "exchanges": [
       "gateio",
       "kucoin"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "S",
     "name": "Sonic",
-    "price": 0.02478199,
-    "market_cap": 108568689,
+    "price": 0.02499781,
+    "market_cap": 109511817,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2117,83 +2117,47 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "RITUAL",
-    "name": "Ritual",
-    "price": 0.059846,
-    "market_cap": 107723353,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "RLB",
     "name": "Rollbit Coin",
-    "price": 0.06984,
-    "market_cap": 105907376,
+    "price": 0.069824,
+    "market_cap": 105879973,
     "exchanges": [
       "bitget"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "XCN",
     "name": "Onyxcoin",
-    "price": 0.00260809,
-    "market_cap": 103234643,
+    "price": 0.00258945,
+    "market_cap": 102485215,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "CRCLX",
     "name": "Circle xStock",
-    "price": 46.03,
-    "market_cap": 103171883,
+    "price": 45.43,
+    "market_cap": 101810794,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "TWT",
-    "name": "Trust Wallet",
-    "price": 0.241304,
-    "market_cap": 100539240,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "SOSO",
-    "name": "SoSoValue",
-    "price": 0.272703,
-    "market_cap": 100127748,
-    "exchanges": [
-      "gateio",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PONS",
     "name": "Pons",
-    "price": 0.147783,
-    "market_cap": 98495764,
+    "price": 0.150436,
+    "market_cap": 100262074,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2201,13 +2165,37 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "SOSO",
+    "name": "SoSoValue",
+    "price": 0.272072,
+    "market_cap": 99909323,
+    "exchanges": [
+      "gateio",
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "TWT",
+    "name": "Trust Wallet",
+    "price": 0.239423,
+    "market_cap": 99742434,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "MANA",
     "name": "Decentraland",
-    "price": 0.0498562,
-    "market_cap": 97631514,
+    "price": 0.04959283,
+    "market_cap": 97117311,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2215,13 +2203,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "NEO",
     "name": "NEO",
-    "price": 1.37,
-    "market_cap": 96816649,
+    "price": 1.36,
+    "market_cap": 96196584,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2229,38 +2217,38 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "O",
     "name": "o1.exchange",
-    "price": 0.583632,
-    "market_cap": 93381185,
+    "price": 0.577721,
+    "market_cap": 92441520,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "XEC",
     "name": "eCash",
-    "price": 4.63e-06,
-    "market_cap": 93075463,
+    "price": 4.59e-06,
+    "market_cap": 92393596,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ZAMA",
     "name": "Zama",
-    "price": 0.03716496,
-    "market_cap": 91461199,
+    "price": 0.03749028,
+    "market_cap": 92194982,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2268,156 +2256,129 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PROS",
     "name": "Pharos",
-    "price": 0.669956,
-    "market_cap": 90845984,
+    "price": 0.678081,
+    "market_cap": 91936707,
     "exchanges": [
       "bitget",
       "kucoin",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "MET",
-    "name": "Meteora",
-    "price": 0.158553,
-    "market_cap": 90803136,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "AXS",
-    "name": "Axie Infinity",
-    "price": 0.513234,
-    "market_cap": 90122655,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "A",
-    "name": "Vaulta",
-    "price": 0.053384,
-    "market_cap": 89987143,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "TRAC",
     "name": "OriginTrail",
-    "price": 0.200879,
-    "market_cap": 89847943,
+    "price": 0.200637,
+    "market_cap": 89741803,
     "exchanges": [
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "MET",
+    "name": "Meteora",
+    "price": 0.156654,
+    "market_cap": 89732991,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "A",
+    "name": "Vaulta",
+    "price": 0.053126,
+    "market_cap": 89548347,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "AXS",
+    "name": "Axie Infinity",
+    "price": 0.509284,
+    "market_cap": 89429233,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ICNT",
+    "name": "Impossible Cloud Network Token",
+    "price": 0.346959,
+    "market_cap": 87666403,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "DBR",
     "name": "deBridge",
-    "price": 0.01340875,
-    "market_cap": 87590482,
+    "price": 0.0134141,
+    "market_cap": 87621420,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "JTO",
-    "name": "Jito",
-    "price": 0.158024,
-    "market_cap": 87277052,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "GENIUS",
-    "name": "Genius",
-    "price": 0.257921,
-    "market_cap": 86500709,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ULTIMA",
-    "name": "Ultima",
-    "price": 1019.94,
-    "market_cap": 86396662,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "TAG",
     "name": "TAGGER",
-    "price": 0.0007894,
-    "market_cap": 85937537,
+    "price": 0.00080288,
+    "market_cap": 87406552,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "CVX",
-    "name": "Convex Finance",
-    "price": 0.921539,
-    "market_cap": 85882416,
+    "symbol": "GENIUS",
+    "name": "Genius",
+    "price": 0.259894,
+    "market_cap": 87135805,
     "exchanges": [
+      "bitget",
       "gateio",
       "kucoin",
-      "mexc",
-      "okx"
+      "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BAT",
     "name": "Basic Attention",
-    "price": 0.057385,
-    "market_cap": 85837017,
+    "price": 0.057771,
+    "market_cap": 86430170,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2425,49 +2386,100 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "FLUID",
-    "name": "Fluid",
-    "price": 1.023,
-    "market_cap": 85646370,
+    "symbol": "JTO",
+    "name": "Jito",
+    "price": 0.155847,
+    "market_cap": 86075092,
     "exchanges": [
+      "bitget",
       "gateio",
+      "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "CVX",
+    "name": "Convex Finance",
+    "price": 0.919593,
+    "market_cap": 85701068,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ULTIMA",
+    "name": "Ultima",
+    "price": 1005.65,
+    "market_cap": 85186533,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "SPCXX",
     "name": "SpaceX xStock",
-    "price": 145.13,
-    "market_cap": 85560923,
+    "price": 144.42,
+    "market_cap": 85145154,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "FLUID",
+    "name": "Fluid",
+    "price": 1.006,
+    "market_cap": 84168922,
+    "exchanges": [
+      "gateio",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "RITUAL",
+    "name": "Ritual",
+    "price": 0.04657432,
+    "market_cap": 83833783,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "PROM",
     "name": "Prom",
-    "price": 4.67,
-    "market_cap": 85254321,
+    "price": 4.56,
+    "market_cap": 83207846,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SAND",
     "name": "The Sandbox",
-    "price": 0.02816059,
-    "market_cap": 82725653,
+    "price": 0.02796783,
+    "market_cap": 82159394,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2475,108 +2487,108 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SN51",
     "name": "lium",
-    "price": 15.74,
-    "market_cap": 82583477,
+    "price": 15.62,
+    "market_cap": 81951565,
     "exchanges": [
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "B",
-    "name": "BUILDon",
-    "price": 0.081863,
-    "market_cap": 81863192,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SPYX",
     "name": "SP500 xStock",
-    "price": 710.8,
-    "market_cap": 81741473,
+    "price": 710.27,
+    "market_cap": 81680974,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "MSTRX",
-    "name": "MicroStrategy xStock",
-    "price": 63.22,
-    "market_cap": 81273188,
+    "symbol": "B",
+    "name": "BUILDon",
+    "price": 0.080487,
+    "market_cap": 80487180,
     "exchanges": [
+      "bitget",
       "gateio",
-      "kucoin"
+      "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SYRUP",
     "name": "Maple Finance",
-    "price": 0.06948,
-    "market_cap": 81101691,
+    "price": 0.068733,
+    "market_cap": 80230077,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "AWE",
-    "name": "AWE Network",
-    "price": 0.04128011,
-    "market_cap": 80183328,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "QQQX",
-    "name": "Nasdaq xStock",
-    "price": 645.87,
-    "market_cap": 79032407,
+    "symbol": "MSTRX",
+    "name": "MicroStrategy xStock",
+    "price": 62.25,
+    "market_cap": 80026044,
     "exchanges": [
       "gateio",
       "kucoin"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "BR",
     "name": "Bedrock",
-    "price": 0.266147,
-    "market_cap": 78956818,
+    "price": 0.268431,
+    "market_cap": 79634415,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "AWE",
+    "name": "AWE Network",
+    "price": 0.04098618,
+    "market_cap": 79612389,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "QQQX",
+    "name": "Nasdaq xStock",
+    "price": 644.1,
+    "market_cap": 78815544,
+    "exchanges": [
+      "gateio",
+      "kucoin"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "GMX",
     "name": "GMX",
     "price": 7.25,
-    "market_cap": 77959627,
+    "market_cap": 77938916,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2584,61 +2596,49 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ICNT",
-    "name": "Impossible Cloud Network Token",
-    "price": 0.307474,
-    "market_cap": 77792890,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "GLM",
     "name": "Golem",
-    "price": 0.077418,
-    "market_cap": 77417790,
+    "price": 0.077236,
+    "market_cap": 77235767,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "USELESS",
     "name": "Useless Coin",
-    "price": 0.077166,
-    "market_cap": 77161012,
+    "price": 0.076325,
+    "market_cap": 76320649,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "AIOZ",
     "name": "AIOZ Network",
-    "price": 0.058202,
-    "market_cap": 75454146,
+    "price": 0.057708,
+    "market_cap": 74813961,
     "exchanges": [
       "gateio",
       "kucoin"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "CHZ",
     "name": "Chiliz",
-    "price": 0.0069573,
-    "market_cap": 74144136,
+    "price": 0.00690401,
+    "market_cap": 73576259,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2646,24 +2646,13 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "SFP",
-    "name": "SafePal",
-    "price": 0.145535,
-    "market_cap": 72767638,
-    "exchanges": [
-      "gateio",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "2Z",
     "name": "DoubleZero",
-    "price": 0.01330689,
-    "market_cap": 72379302,
+    "price": 0.0133003,
+    "market_cap": 72343472,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2671,50 +2660,61 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "FIGHT",
-    "name": "FIGHT",
-    "price": 0.03473581,
-    "market_cap": 71208401,
+    "symbol": "SFP",
+    "name": "SafePal",
+    "price": 0.144633,
+    "market_cap": 72316447,
     "exchanges": [
-      "kucoin",
+      "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "EIGEN",
-    "name": "EigenCloud (prev. EigenLayer)",
-    "price": 0.066564,
-    "market_cap": 71037955,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ESP",
     "name": "Espresso",
-    "price": 0.091917,
-    "market_cap": 69778432,
+    "price": 0.093483,
+    "market_cap": 70966851,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "FIGHT",
+    "name": "FIGHT",
+    "price": 0.03437396,
+    "market_cap": 70466621,
+    "exchanges": [
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "EIGEN",
+    "name": "EigenCloud (prev. EigenLayer)",
+    "price": 0.065776,
+    "market_cap": 70197195,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "1INCH",
     "name": "1INCH",
-    "price": 0.04828709,
-    "market_cap": 68651944,
+    "price": 0.04830095,
+    "market_cap": 68671656,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2722,208 +2722,224 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "NPC",
     "name": "Non-Playable Coin",
-    "price": 0.00849097,
-    "market_cap": 68353352,
+    "price": 0.00849539,
+    "market_cap": 68388981,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "BGBTC",
-    "name": "Bitget Wrapped BTC",
-    "price": 48417,
-    "market_cap": 67009627,
-    "exchanges": [
-      "bitget"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "KNTQ",
     "name": "Kinetiq",
-    "price": 0.177855,
-    "market_cap": 66883541,
+    "price": 0.176582,
+    "market_cap": 66404694,
     "exchanges": [
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "SNX",
-    "name": "Synthetix",
-    "price": 0.114514,
-    "market_cap": 66530185,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ZK",
-    "name": "ZKsync",
-    "price": 0.00580467,
-    "market_cap": 65920265,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "RSR",
-    "name": "Reserve Rights",
-    "price": 0.00103727,
-    "market_cap": 64884664,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "XAUM",
-    "name": "Matrixdock Gold",
-    "price": 3729.81,
-    "market_cap": 64749141,
-    "exchanges": [
-      "kucoin"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "GOOGLX",
-    "name": "Alphabet xStock",
-    "price": 271.82,
-    "market_cap": 63815244,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "IMX",
-    "name": "Immutable",
-    "price": 0.070238,
-    "market_cap": 63527952,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ORCA",
-    "name": "Orca",
-    "price": 1.041,
-    "market_cap": 63262223,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "SKR",
-    "name": "Seeker",
-    "price": 0.00843525,
-    "market_cap": 63134615,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "IDOL",
     "name": "MEET48",
-    "price": 0.02757436,
-    "market_cap": 62776596,
+    "price": 0.02913903,
+    "market_cap": 66338784,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "DOG",
-    "name": "Dog (Bitcoin)",
-    "price": 0.00062004,
-    "market_cap": 62004169,
+    "symbol": "BGBTC",
+    "name": "Bitget Wrapped BTC",
+    "price": 47736,
+    "market_cap": 66066392,
+    "exchanges": [
+      "bitget"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "SNX",
+    "name": "Synthetix",
+    "price": 0.113612,
+    "market_cap": 66006096,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ZK",
+    "name": "ZKsync",
+    "price": 0.00573064,
+    "market_cap": 65079556,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "XAUM",
+    "name": "Matrixdock Gold",
+    "price": 3730.01,
+    "market_cap": 64752678,
+    "exchanges": [
+      "kucoin"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "RSR",
+    "name": "Reserve Rights",
+    "price": 0.00103511,
+    "market_cap": 64749499,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "GOOGLX",
+    "name": "Alphabet xStock",
+    "price": 271.67,
+    "market_cap": 63778751,
     "exchanges": [
       "gateio",
+      "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "ANVL",
-    "name": "Anvil",
-    "price": 0.00070175,
-    "market_cap": 61811071,
+    "symbol": "IMX",
+    "name": "Immutable",
+    "price": 0.070288,
+    "market_cap": 63573873,
     "exchanges": [
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "CRCLON",
-    "name": "Circle Internet Group (Ondo Tokenized Stock)",
-    "price": 45.98,
-    "market_cap": 61567531,
-    "exchanges": [
+      "bitget",
       "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "CKB",
+    "name": "Nervos Network",
+    "price": 0.00126164,
+    "market_cap": 63178497,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "SKR",
+    "name": "Seeker",
+    "price": 0.00840232,
+    "market_cap": 62888100,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ORCA",
+    "name": "Orca",
+    "price": 1.024,
+    "market_cap": 62271404,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "SUPER",
     "name": "SuperVerse",
-    "price": 0.09356,
-    "market_cap": 61391083,
+    "price": 0.093355,
+    "market_cap": 61256131,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "CRCLON",
+    "name": "Circle Internet Group (Ondo Tokenized Stock)",
+    "price": 45.55,
+    "market_cap": 60988919,
+    "exchanges": [
+      "gateio",
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ANVL",
+    "name": "Anvil",
+    "price": 0.00069192,
+    "market_cap": 60944927,
+    "exchanges": [
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ALLO",
+    "name": "Allora",
+    "price": 0.138183,
+    "market_cap": 60581305,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "QTUM",
     "name": "Qtum",
-    "price": 0.573131,
-    "market_cap": 60848116,
+    "price": 0.569614,
+    "market_cap": 60474753,
     "exchanges": [
       "bitget",
       "gateio",
@@ -2931,89 +2947,49 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ZEN",
-    "name": "Horizen",
-    "price": 3.25,
-    "market_cap": 60358031,
-    "exchanges": [
-      "bitget",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ADI",
     "name": "ADI",
-    "price": 6.95,
-    "market_cap": 60130305,
+    "price": 6.97,
+    "market_cap": 60275834,
     "exchanges": [
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "CKB",
-    "name": "Nervos Network",
-    "price": 0.0011961,
-    "market_cap": 59895599,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "EGLD",
     "name": "MultiversX",
     "price": 1.91,
-    "market_cap": 59883715,
+    "market_cap": 60067193,
     "exchanges": [
       "gateio",
       "kucoin",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "WIN",
-    "name": "WINkLink",
-    "price": 6.453e-05,
-    "market_cap": 59772838,
+    "symbol": "ZEN",
+    "name": "Horizen",
+    "price": 3.22,
+    "market_cap": 59774985,
     "exchanges": [
       "bitget",
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "GALA",
-    "name": "GALA",
-    "price": 0.00114528,
-    "market_cap": 59675730,
-    "exchanges": [
-      "bitget",
-      "gateio",
       "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "EDGE",
     "name": "edgeX",
-    "price": 0.169583,
-    "market_cap": 59354146,
+    "price": 0.170139,
+    "market_cap": 59548656,
     "exchanges": [
       "bitget",
       "gateio",
@@ -3021,77 +2997,88 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ALLO",
-    "name": "Allora",
-    "price": 0.134785,
-    "market_cap": 59091296,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "PLUME",
     "name": "Plume",
-    "price": 0.00839436,
-    "market_cap": 59015526,
+    "price": 0.00842347,
+    "market_cap": 59220180,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "FARTCOIN",
-    "name": "Fartcoin",
-    "price": 0.058776,
-    "market_cap": 58770580,
+    "symbol": "WIN",
+    "name": "WINkLink",
+    "price": 6.365e-05,
+    "market_cap": 58965467,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "SHX",
-    "name": "Stronghold",
-    "price": 0.00305773,
-    "market_cap": 58727292,
+    "symbol": "GALA",
+    "name": "GALA",
+    "price": 0.00113085,
+    "market_cap": 58923420,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "DOG",
+    "name": "Dog (Bitcoin)",
+    "price": 0.00058852,
+    "market_cap": 58851831,
     "exchanges": [
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ONE",
     "name": "ONEchain",
-    "price": 0.099298,
-    "market_cap": 58019660,
+    "price": 0.099874,
+    "market_cap": 58362536,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "SHX",
+    "name": "Stronghold",
+    "price": 0.00301864,
+    "market_cap": 57976651,
+    "exchanges": [
+      "gateio",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "AERO",
     "name": "Aerodrome Finance",
-    "price": 0.34368,
-    "market_cap": 57861474,
+    "price": 0.344309,
+    "market_cap": 57965292,
     "exchanges": [
       "bitget",
       "gateio",
@@ -3099,68 +3086,48 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "FARTCOIN",
+    "name": "Fartcoin",
+    "price": 0.057829,
+    "market_cap": 57823801,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "RAIL",
     "name": "Railgun",
-    "price": 0.958172,
-    "market_cap": 57490310,
+    "price": 0.95779,
+    "market_cap": 57467374,
     "exchanges": [
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "TSLAX",
     "name": "Tesla xStock",
-    "price": 353.39,
-    "market_cap": 57433797,
+    "price": 352.26,
+    "market_cap": 57250012,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "CHEEMS",
-    "name": "Cheems Token",
-    "price": 2.80388e-07,
-    "market_cap": 57107487,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "SN64",
-    "name": "Chutes",
-    "price": 8.55,
-    "market_cap": 56795471,
-    "exchanges": [
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "BAN",
-    "name": "Comedian",
-    "price": 0.056281,
-    "market_cap": 56278850,
-    "exchanges": [
-      "gateio",
-      "kucoin"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "NMR",
     "name": "Numeraire",
-    "price": 7.75,
-    "market_cap": 56144708,
+    "price": 7.84,
+    "market_cap": 56815586,
     "exchanges": [
       "bitget",
       "gateio",
@@ -3168,26 +3135,59 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "BAN",
+    "name": "Comedian",
+    "price": 0.056357,
+    "market_cap": 56354903,
+    "exchanges": [
+      "gateio",
+      "kucoin"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "SN64",
+    "name": "Chutes",
+    "price": 8.48,
+    "market_cap": 56308260,
+    "exchanges": [
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "CHEEMS",
+    "name": "Cheems Token",
+    "price": 2.75148e-07,
+    "market_cap": 56040144,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "GAS",
     "name": "Gas",
-    "price": 0.859373,
-    "market_cap": 55939640,
+    "price": 0.857944,
+    "market_cap": 55846622,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "ZRX",
     "name": "0x Protocol",
-    "price": 0.065013,
-    "market_cap": 55157066,
+    "price": 0.064316,
+    "market_cap": 54565381,
     "exchanges": [
       "bitget",
       "gateio",
@@ -3195,167 +3195,179 @@
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "JELLYJELLY",
     "name": "Jelly-My-Jelly",
-    "price": 0.054348,
-    "market_cap": 54347931,
+    "price": 0.054475,
+    "market_cap": 54474699,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "BANANAS31",
-    "name": "Banana For Scale",
-    "price": 0.00542298,
-    "market_cap": 54229763,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "ATH",
-    "name": "Aethir",
-    "price": 0.00268485,
-    "market_cap": 54042806,
-    "exchanges": [
-      "bitget",
-      "gateio",
-      "kucoin",
-      "mexc",
-      "okx"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "SPYON",
     "name": "SPDR S&P 500 ETF (Ondo Tokenized ETF)",
-    "price": 715.1,
-    "market_cap": 53813684,
+    "price": 713.49,
+    "market_cap": 53692774,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "ATH",
+    "name": "Aethir",
+    "price": 0.0026568,
+    "market_cap": 53478060,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc",
+      "okx"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "BANANAS31",
+    "name": "Banana For Scale",
+    "price": 0.00533657,
+    "market_cap": 53365727,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "FORM",
     "name": "Four",
-    "price": 0.140458,
-    "market_cap": 53636342,
+    "price": 0.139597,
+    "market_cap": 53307533,
     "exchanges": [
       "bitget",
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "WAL",
     "name": "Walrus",
-    "price": 0.01943075,
-    "market_cap": 52936638,
+    "price": 0.01940313,
+    "market_cap": 52861413,
     "exchanges": [
       "bitget",
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "HOT",
-    "name": "Holo",
-    "price": 0.0002936,
-    "market_cap": 52149361,
-    "exchanges": [
-      "gateio",
-      "mexc"
-    ],
-    "timestamp": 1797152261
-  },
-  {
-    "symbol": "CASHCAT",
-    "name": "Cash Cat",
-    "price": 0.052625,
-    "market_cap": 51959567,
-    "exchanges": [
-      "gateio",
-      "kucoin",
-      "mexc"
-    ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "AB",
     "name": "AB",
-    "price": 0.00052402,
-    "market_cap": 51785634,
+    "price": 0.00052395,
+    "market_cap": 51778652,
     "exchanges": [
       "bitget",
       "gateio",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
-    "symbol": "PEAQ",
-    "name": "peaq",
-    "price": 0.01948509,
-    "market_cap": 51652715,
+    "symbol": "HOT",
+    "name": "Holo",
+    "price": 0.00029084,
+    "market_cap": 51658615,
     "exchanges": [
-      "bitget",
+      "gateio",
+      "mexc"
+    ],
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "CASHCAT",
+    "name": "Cash Cat",
+    "price": 0.051982,
+    "market_cap": 51325112,
+    "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "TFUEL",
+    "name": "Theta Fuel",
+    "price": 0.00678855,
+    "market_cap": 51322764,
+    "exchanges": [
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "WEMIX",
     "name": "WEMIX",
-    "price": 0.102674,
-    "market_cap": 51456183,
+    "price": 0.102163,
+    "market_cap": 51200226,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
+  },
+  {
+    "symbol": "PEAQ",
+    "name": "peaq",
+    "price": 0.01930908,
+    "market_cap": 51187190,
+    "exchanges": [
+      "bitget",
+      "gateio",
+      "kucoin",
+      "mexc"
+    ],
+    "timestamp": 1797163329
   },
   {
     "symbol": "LPT",
     "name": "Livepeer",
-    "price": 0.846325,
-    "market_cap": 50750188,
+    "price": 0.843517,
+    "market_cap": 50581804,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   },
   {
     "symbol": "YFI",
     "name": "yearn.finance",
-    "price": 1412.57,
-    "market_cap": 50669561,
+    "price": 1401.93,
+    "market_cap": 50287603,
     "exchanges": [
       "gateio",
       "kucoin",
       "mexc",
       "okx"
     ],
-    "timestamp": 1797152261
+    "timestamp": 1797163329
   }
 ]
